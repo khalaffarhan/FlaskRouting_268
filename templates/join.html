@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Form</title>
+</head>
+<body>
+    <h2>Here we are adding two new data to the database</h2>
+    <form method="POST" action="/join">
+        <label>Nama:</label>
+        <input type="text" name="name" required><br>
+        
+        <label>Email:</label>
+        <input type="email" name="email" required><br>
+        
+        <label>Kota:</label>
+        <input type="text" name="city" required><br>
+        
+        <label>Negara:</label>
+        <input type="text" name="country" required><br>
+        
+        <label>Nomor Telepon:</label>
+        <input type="text" name="phone" required><br>
+        
+        <button type="submit">submit</button>
+    </form>
+    <br>
+    <a href="/">Back to Home</a>
+</body>
+</html>
